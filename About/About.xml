@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+   <name>No BabyPods</name>
+   <author>frame</author>
+   <supportedVersions>
+      <li>1.7</li>
+   </supportedVersions>
+   <packageId>frame.nobabypods</packageId>
+   <description>Baby Transport Pod events were originally introduced in the Biotech DLC but never worked before patch 1.7.
+
+This mod disables the incident by setting its chance to 0%.
+   
+Source: https://github.com/frame/RimWorld-NoBabyPods
+   </description>
+   <modDependencies>
+      <li>
+         <packageId>Ludeon.RimWorld.Biotech</packageId>
+         <displayName>Biotech</displayName>
+      </li>
+   </modDependencies>
+   <loadAfter>
+      <li>Ludeon.RimWorld.Biotech</li>
+   </loadAfter>
+</ModMetaData>

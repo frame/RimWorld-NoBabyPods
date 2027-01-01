@@ -9,7 +9,9 @@
    <description>Baby Transport Pod events were originally introduced in the Biotech DLC but never worked before patch 1.7.
 
 This mod disables the incident by setting its chance to 0%.
-   
+
+Based on MortalSmurph's BabyPods mod.
+
 Source: https://github.com/frame/RimWorld-NoBabyPods
    </description>
    <modDependencies>

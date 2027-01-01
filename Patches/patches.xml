@@ -6,4 +6,10 @@
 			<baseChance>0</baseChance>
 		</value>
 	</Operation>
+	<Operation Class="PatchOperationReplace">
+		<xpath>/Defs/IncidentDef[defName="RefugeePodCrash_Baby"]/category</xpath>
+		<value>
+			<category>Special</category>
+		</value>
+	</Operation>
 </Patch>
